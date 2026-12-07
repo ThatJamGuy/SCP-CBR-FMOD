@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{d5c24780-9f46-42dd-973c-46f85139189b}">
+	<object class="AudioFile" id="{0e319ff7-fc07-4f55-b4e4-4d51b27f5813}">
 		<property name="assetPath">
-			<value>705480__felixblume__fan-ceiling-whining-blade-turning-with-shop-ambience-traffic-outside-and-voices-at-the-end.wav</value>
-		</property>
-		<property name="isStreaming">
-			<value>true</value>
+			<value>SFX_New/Alarms/alarm_16.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>
@@ -14,7 +11,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>159.20064583333334</value>
+			<value>8.3532708333333332</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{bb207cbb-91a3-438a-8739-c083dc59e2e5}</destination>

@@ -200,7 +200,6 @@
 		<property name="start">
 			<value>9</value>
 		</property>
-		<property name="name" />
 		<property name="volume">
 			<value>-6</value>
 		</property>
@@ -358,6 +357,9 @@
 		</property>
 		<property name="initialValue">
 			<value>-80</value>
+		</property>
+		<property name="attackTime">
+			<value>5000</value>
 		</property>
 		<property name="releaseTime">
 			<value>10000</value>

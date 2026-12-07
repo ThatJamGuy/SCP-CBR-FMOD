@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{2120b31d-72e7-434a-9103-60623b8b0a09}">
+	<object class="AudioFile" id="{2fc0d24f-b0ea-4a58-9dbf-672b982fb03c}">
 		<property name="assetPath">
-			<value>135035__mrlindstrom__oncomingstorm.wav</value>
+			<value>SFX_New/General/fan_02_loop.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
@@ -11,10 +11,10 @@
 			<value>44.0999985</value>
 		</property>
 		<property name="channelCount">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<property name="length">
-			<value>36</value>
+			<value>12</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{bb207cbb-91a3-438a-8739-c083dc59e2e5}</destination>
