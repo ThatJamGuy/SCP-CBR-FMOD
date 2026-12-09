@@ -235,7 +235,7 @@
 	</object>
 	<object class="AutomationPoint" id="{95e0b397-aba2-4ab4-b0e4-1dcc485a35a0}">
 		<property name="position">
-			<value>10</value>
+			<value>15</value>
 		</property>
 		<property name="value">
 			<value>-80</value>
@@ -265,7 +265,7 @@
 	</object>
 	<object class="AutomationPoint" id="{8f18df4b-2524-4614-8888-c7e2c0852970}">
 		<property name="position">
-			<value>10</value>
+			<value>15</value>
 		</property>
 		<property name="value">
 			<value>-80</value>
@@ -273,7 +273,7 @@
 	</object>
 	<object class="AutomationPoint" id="{9e84e0e7-0808-47e3-a2ed-456b2ebebeb9}">
 		<property name="position">
-			<value>10</value>
+			<value>15</value>
 		</property>
 		<property name="value">
 			<value>10</value>

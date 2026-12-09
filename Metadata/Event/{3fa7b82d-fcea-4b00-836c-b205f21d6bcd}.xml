@@ -5,7 +5,7 @@
 			<value>Enter_Breach</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>0</value>
 		</property>
 		<relationship name="folder">
 			<destination>{57e1f109-299c-4353-a2ae-f865d35856fe}</destination>
@@ -82,11 +82,7 @@
 			<destination>{5c6a9336-290b-434c-a370-d0de42325a7b}</destination>
 		</relationship>
 	</object>
-	<object class="MultiSound" id="{f8fab3b3-1bbf-4fc8-927f-1ecb0eafe16e}">
-		<relationship name="sounds">
-			<destination>{30e29672-36a1-41c3-af54-26afbb164cfb}</destination>
-		</relationship>
-	</object>
+	<object class="MultiSound" id="{f8fab3b3-1bbf-4fc8-927f-1ecb0eafe16e}" />
 	<object class="MixerBusEffectChain" id="{6f22baee-82c4-45e9-90f2-29231f4f07f7}">
 		<relationship name="effects">
 			<destination>{dcf1e56b-4e77-435b-ab04-5f0f6a1744c2}</destination>
@@ -99,11 +95,6 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{7c580219-8838-4e59-ae40-cc4b419a191b}" />
-	<object class="SingleSound" id="{30e29672-36a1-41c3-af54-26afbb164cfb}">
-		<relationship name="audioFile">
-			<destination>{46d84856-5905-41e8-992a-9908c6cf9c46}</destination>
-		</relationship>
-	</object>
 	<object class="MixerBusFader" id="{dcf1e56b-4e77-435b-ab04-5f0f6a1744c2}" />
 	<object class="MixerBusFader" id="{22f49e0c-d240-4308-a19e-c0118a2a9f66}" />
 </objects>
