@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{e507d397-4524-4404-a90d-f15fac5c6d4d}">
 		<property name="assetPath">
-			<value>sfx_cb_a/General/Elevator/elevator_beep.ogg</value>
+			<value>sfx_cb/General/Elevator/elevator_beep.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

@@ -127,6 +127,9 @@
 	</object>
 	<object class="MixerBusPanner" id="{6efea6de-881c-4d2b-823a-52346c076833}" />
 	<object class="EventSound" id="{3a8d5a00-06b5-451f-8868-04dc57fe6066}">
+		<relationship name="modulators">
+			<destination>{59b5f4e6-c23b-46f0-b86e-ae03fd5efacb}</destination>
+		</relationship>
 		<relationship name="event">
 			<destination>{d46a59f6-9074-41ad-aedf-1fad09dd4f46}</destination>
 		</relationship>
@@ -135,6 +138,9 @@
 		<property name="start">
 			<value>1</value>
 		</property>
+		<relationship name="modulators">
+			<destination>{243e52d7-fc74-495f-9e9e-935af5d55c47}</destination>
+		</relationship>
 		<relationship name="parameters">
 			<destination>{0a10dd57-f838-4bee-a29f-6a2bf619b060}</destination>
 		</relationship>
@@ -146,6 +152,9 @@
 		<property name="start">
 			<value>3</value>
 		</property>
+		<relationship name="modulators">
+			<destination>{f0d06698-8945-4b91-a06b-bc0e8be1f617}</destination>
+		</relationship>
 		<relationship name="event">
 			<destination>{f889a623-ec0b-4d52-be96-576e568a371b}</destination>
 		</relationship>
@@ -162,6 +171,9 @@
 		<property name="start">
 			<value>5</value>
 		</property>
+		<relationship name="modulators">
+			<destination>{8a546872-023c-4cdd-89b7-e1b6dd19c24b}</destination>
+		</relationship>
 		<relationship name="event">
 			<destination>{45978e56-9148-4849-86e2-90bbd1c03452}</destination>
 		</relationship>
@@ -197,6 +209,9 @@
 		<property name="start">
 			<value>2</value>
 		</property>
+		<relationship name="modulators">
+			<destination>{c44428f9-fd6b-42f5-bcc6-185b14f9b37c}</destination>
+		</relationship>
 		<relationship name="event">
 			<destination>{df627151-66e3-40c5-af00-695f4ab9ef54}</destination>
 		</relationship>
@@ -249,15 +264,73 @@
 	</object>
 	<object class="MixerBusPanner" id="{2400d003-9216-4410-9790-8db143bd537b}" />
 	<object class="MixerBusFader" id="{8c6cd8ae-2882-4497-965d-4b319f9a587e}" />
+	<object class="ADSRModulator" id="{59b5f4e6-c23b-46f0-b86e-ae03fd5efacb}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="ADSRModulator" id="{243e52d7-fc74-495f-9e9e-935af5d55c47}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="ParameterProperty" id="{0a10dd57-f838-4bee-a29f-6a2bf619b060}">
 		<relationship name="parameter">
 			<destination>{f4ad1e5c-a058-4a1d-a951-e026e8c06045}</destination>
 		</relationship>
 	</object>
+	<object class="ADSRModulator" id="{f0d06698-8945-4b91-a06b-bc0e8be1f617}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="ADSRModulator" id="{8a546872-023c-4cdd-89b7-e1b6dd19c24b}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="attackTime">
+			<value>5000</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="ParameterProperty" id="{eb371fd6-44fb-4365-a37a-edde97ca4824}">
 		<relationship name="parameter">
 			<destination>{a94a9d91-c21a-472c-849f-f996f89ffa8c}</destination>
 		</relationship>
+	</object>
+	<object class="ADSRModulator" id="{c44428f9-fd6b-42f5-bcc6-185b14f9b37c}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
 	</object>
 	<object class="ParameterProperty" id="{2b46d445-8db3-4798-9b51-bd3140ed8bda}">
 		<relationship name="parameter">

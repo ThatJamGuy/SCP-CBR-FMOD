@@ -65,7 +65,7 @@
 	<object class="MarkerTrack" id="{2bc218c8-05b9-4f62-9d7a-40ea1c600892}" />
 	<object class="GroupTrack" id="{3662a7e5-64a4-4663-9e5c-5b7b9d98eda0}">
 		<relationship name="modules">
-			<destination>{024c761b-e38f-4574-9b9a-76189c8826af}</destination>
+			<destination>{71bac083-4750-42c6-8134-4d71806edd4f}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{f1481737-9ff0-4b1e-90f9-b454c1c4f559}</destination>
@@ -81,17 +81,14 @@
 	</object>
 	<object class="Timeline" id="{8f3f8274-8bfb-42ac-9ab4-45b9c566fd4a}">
 		<relationship name="modules">
-			<destination>{024c761b-e38f-4574-9b9a-76189c8826af}</destination>
 			<destination>{b982c68d-5d4f-4b6c-b6a2-3c5256152847}</destination>
+			<destination>{71bac083-4750-42c6-8134-4d71806edd4f}</destination>
 		</relationship>
 		<relationship name="markers">
-			<destination>{fad2e565-329d-4f67-8387-9cb28d2f6c3f}</destination>
+			<destination>{6a2cc1c5-7d96-416c-95c0-3778ac5da0fb}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{60ce0afe-3625-4b32-a912-30039abe5390}">
-		<property name="volume">
-			<value>-7</value>
-		</property>
 		<relationship name="modulators">
 			<destination>{5b41c6d0-9172-4e50-802a-fd3326dc01e9}</destination>
 		</relationship>
@@ -111,12 +108,12 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{ccd9a62f-18f9-42e0-ae16-ed5a452165ad}" />
-	<object class="SingleSound" id="{024c761b-e38f-4574-9b9a-76189c8826af}">
+	<object class="SingleSound" id="{71bac083-4750-42c6-8134-4d71806edd4f}">
 		<property name="length">
-			<value>83.571428571428569</value>
+			<value>33.205759637188208</value>
 		</property>
 		<relationship name="audioFile">
-			<destination>{e777dfb1-60d5-4014-be8e-82e43523f9ed}</destination>
+			<destination>{e6f53e75-cfa1-40f1-a33f-0ab47ec64635}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{f1481737-9ff0-4b1e-90f9-b454c1c4f559}">
@@ -135,7 +132,7 @@
 	</object>
 	<object class="SoundScatterer" id="{b982c68d-5d4f-4b6c-b6a2-3c5256152847}">
 		<property name="length">
-			<value>83.571428571428569</value>
+			<value>33.205759637188208</value>
 		</property>
 		<property name="minimumTimeBetweenSounds">
 			<value>1000</value>
@@ -164,12 +161,12 @@
 			<destination>{60ce0afe-3625-4b32-a912-30039abe5390}</destination>
 		</relationship>
 	</object>
-	<object class="LoopRegion" id="{fad2e565-329d-4f67-8387-9cb28d2f6c3f}">
+	<object class="LoopRegion" id="{6a2cc1c5-7d96-416c-95c0-3778ac5da0fb}">
 		<property name="position">
 			<value>0</value>
 		</property>
 		<property name="length">
-			<value>83.571428571428569</value>
+			<value>33.205759637188208</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{8f3f8274-8bfb-42ac-9ab4-45b9c566fd4a}</destination>
@@ -196,9 +193,6 @@
 		</property>
 		<property name="decayTime">
 			<value>2000</value>
-		</property>
-		<property name="releaseTime">
-			<value>2600</value>
 		</property>
 		<property name="releaseShape">
 			<value>0.456475109</value>
