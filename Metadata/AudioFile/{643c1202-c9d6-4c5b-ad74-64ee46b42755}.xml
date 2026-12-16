@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{643c1202-c9d6-4c5b-ad74-64ee46b42755}">
 		<property name="assetPath">
-			<value>Music/Revival/CBR - HCZ.ogg</value>
+			<value>music/music-hcz_base.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

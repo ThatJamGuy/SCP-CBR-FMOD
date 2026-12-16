@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{78349066-90ad-4134-9b6c-31ad5c084cf2}">
 		<property name="assetPath">
-			<value>Music/Revival/CBR - 914.ogg</value>
+			<value>music/scp/music-914.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

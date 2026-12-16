@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{ab1a5b1e-6837-477d-a88c-e3e8fd15ec76}">
 		<property name="name">
-			<value>Stinger_ChamberC</value>
+			<value>OS-Stinger_173Breach</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>

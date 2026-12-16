@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{38873c98-da26-479b-8e61-3baa114829fa}">
 		<property name="assetPath">
-			<value>SFX_New/Character/D9341/receive_achievement.ogg</value>
+			<value>music/music-get_achievement.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

@@ -16,11 +16,12 @@
 			<value>2</value>
 		</property>
 		<property name="maximum">
-			<value>15</value>
+			<value>12</value>
 		</property>
 		<property name="enumerationLabels">
 			<value>Menu</value>
 			<value>Intro</value>
+			<value>Breach</value>
 			<value>LCZ</value>
 			<value>HCZ</value>
 			<value>SL</value>
@@ -29,10 +30,6 @@
 			<value>SCP_106</value>
 			<value>SCP_173</value>
 			<value>SCP_914</value>
-			<value>GeneralHorror01</value>
-			<value>GeneralHorror02</value>
-			<value>GeneralHorror03</value>
-			<value>GeneralHorror04</value>
 			<value>Credits</value>
 		</property>
 		<property name="initialValue">

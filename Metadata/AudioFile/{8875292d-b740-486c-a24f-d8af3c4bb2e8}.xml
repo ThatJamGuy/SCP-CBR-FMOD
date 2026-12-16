@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{8875292d-b740-486c-a24f-d8af3c4bb2e8}">
 		<property name="assetPath">
-			<value>SFX_CB/SCP/106/Sinkhole.ogg</value>
+			<value>sfx_cb/SCP/106/Sinkhole.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

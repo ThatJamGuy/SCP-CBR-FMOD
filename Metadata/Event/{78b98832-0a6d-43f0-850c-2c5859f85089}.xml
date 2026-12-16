@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{78b98832-0a6d-43f0-850c-2c5859f85089}">
 		<property name="name">
-			<value>TaskComplete_B</value>
+			<value>OS-Task_Done</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>

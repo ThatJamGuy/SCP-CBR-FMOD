@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{a58539ac-45fb-4f0d-8196-e21dceb7e32c}">
 		<property name="assetPath">
-			<value>Music/Global/enter_nukeroom.ogg</value>
+			<value>music/music-enter_nukeroom.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

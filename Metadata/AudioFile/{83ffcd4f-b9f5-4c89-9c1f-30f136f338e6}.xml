@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{83ffcd4f-b9f5-4c89-9c1f-30f136f338e6}">
 		<property name="assetPath">
-			<value>SFX_CB/Room/Intro/ClassD/Gasp.ogg</value>
+			<value>sfx_cb/Room/Intro/ClassD/Gasp.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

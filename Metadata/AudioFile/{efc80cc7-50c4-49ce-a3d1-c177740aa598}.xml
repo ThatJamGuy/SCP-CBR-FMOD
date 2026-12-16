@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{efc80cc7-50c4-49ce-a3d1-c177740aa598}">
 		<property name="assetPath">
-			<value>SFX_New/Horror/horror_reveal173.ogg</value>
+			<value>SFX_New/stingers/horror_reveal173.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

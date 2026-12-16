@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{71c4b116-59ee-4d2f-9eb9-828ded289aab}">
 		<property name="name">
-			<value>Receive_Achievement</value>
+			<value>OS-Get_Achievement</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{b2fb8c06-4f2e-493f-8ce5-c876be843808}">
 		<property name="assetPath">
-			<value>SFX_New/SCP/173/move_intense_01.ogg</value>
+			<value>SFX_New/scp/173/173-moving_start.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

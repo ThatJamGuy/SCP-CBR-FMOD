@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{e7e4a479-87e3-4242-9f7a-9dc6933346b4}">
 		<property name="assetPath">
-			<value>Music/Revival/CBR - 096_Tense.ogg</value>
+			<value>music/scp/music-096_tense.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

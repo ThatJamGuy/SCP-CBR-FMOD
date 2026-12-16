@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{77268150-4d1f-42c3-8f44-e0051cbc2680}">
 		<property name="name">
-			<value>NeckSnap</value>
+			<value>173-NeckSnap</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>

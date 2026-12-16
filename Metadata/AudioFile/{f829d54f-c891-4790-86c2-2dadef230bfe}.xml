@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{f829d54f-c891-4790-86c2-2dadef230bfe}">
 		<property name="assetPath">
-			<value>SFX_New/Horror/horror_05.ogg</value>
+			<value>SFX_New/stingers/173-horror_hybrid_1.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

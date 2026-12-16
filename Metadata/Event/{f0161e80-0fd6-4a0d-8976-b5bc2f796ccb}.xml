@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{f0161e80-0fd6-4a0d-8976-b5bc2f796ccb}">
 		<property name="name">
-			<value>Leave_NukeRoom</value>
+			<value>OS-Leave_NukeRoom</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{2cfa171d-ff74-4b3f-b2d1-922b2b6bcf09}">
 		<property name="assetPath">
-			<value>SFX_CB/Character/Guard/SuicideGuard1.ogg</value>
+			<value>sfx_cb/Character/Guard/SuicideGuard1.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

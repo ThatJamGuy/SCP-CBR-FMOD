@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{08576143-4bdf-470f-9c38-d44f44f1e6ad}">
 		<property name="assetPath">
-			<value>Music/Revival/CBR - Menu4.wav</value>
+			<value>music/music-menu_b.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

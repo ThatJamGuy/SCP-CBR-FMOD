@@ -5,7 +5,7 @@
 			<value>Red</value>
 		</property>
 		<property name="assetPath">
-			<value>SFX_CB/</value>
+			<value>sfx_cb/</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{bb207cbb-91a3-438a-8739-c083dc59e2e5}</destination>

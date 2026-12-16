@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{998d3279-a520-4cc9-b63b-e589db71ea4e}">
 		<property name="assetPath">
-			<value>Music/Global/leave_nukesdisabled.ogg</value>
+			<value>music/music-leave_nukeroom.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
