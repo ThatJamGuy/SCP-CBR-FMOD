@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{a172c87c-5514-4b0d-aa5c-26acec6b6c80}">
 		<property name="assetPath">
-			<value>SFX_New/Misc/introvid_audio.wav</value>
+			<value>sfx_new_a/Misc/introvid_audio.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

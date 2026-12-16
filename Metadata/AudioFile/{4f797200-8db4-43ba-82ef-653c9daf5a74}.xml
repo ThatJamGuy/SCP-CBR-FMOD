@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{4f797200-8db4-43ba-82ef-653c9daf5a74}">
 		<property name="assetPath">
-			<value>SFX_New/General/bigboom2.ogg</value>
+			<value>sfx_new_a/General/bigboom2.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

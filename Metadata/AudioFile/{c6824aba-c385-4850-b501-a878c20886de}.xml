@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{c6824aba-c385-4850-b501-a878c20886de}">
 		<property name="assetPath">
-			<value>SFX_New/Machines/Door/DynamicMover/mover_bigdoor01_move.ogg</value>
+			<value>sfx_new_a/Machines/Door/DynamicMover/mover_bigdoor01_move.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

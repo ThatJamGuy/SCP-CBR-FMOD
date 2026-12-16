@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{fabad319-b270-48c8-b4f1-068791ad0173}">
 		<property name="assetPath">
-			<value>SFX_New/General/metal_scrape.wav</value>
+			<value>sfx_new_a/General/metal_scrape.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

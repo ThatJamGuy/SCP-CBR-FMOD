@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{02bdf410-0f6a-4497-a541-1879e02a84b4}">
 		<property name="assetPath">
-			<value>sfx_cb/Character/Guard/Ulgrin/ExitCellRefuse1.ogg</value>
+			<value>sfx_cb_a/Character/Guard/Ulgrin/ExitCellRefuse1.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

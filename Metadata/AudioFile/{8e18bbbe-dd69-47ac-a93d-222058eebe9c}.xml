@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{8e18bbbe-dd69-47ac-a93d-222058eebe9c}">
 		<property name="assetPath">
-			<value>SFX_New/scp/173/tense_general_01.wav</value>
+			<value>sfx_new_a/scp/173/tense_general_01.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

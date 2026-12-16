@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="EncodableAsset" id="{b3cac57d-805a-4945-8f55-9f6ea1aab704}">
 		<property name="assetPath">
-			<value>SFX_New/Misc/</value>
+			<value>sfx_new_a/Misc/</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{bb207cbb-91a3-438a-8739-c083dc59e2e5}</destination>

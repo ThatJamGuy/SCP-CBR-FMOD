@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{3b971bad-6845-40e6-835f-e7b7ebecda9d}">
 		<property name="assetPath">
-			<value>SFX_New/General/p90_shootnew.ogg</value>
+			<value>sfx_new_a/General/p90_shootnew.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

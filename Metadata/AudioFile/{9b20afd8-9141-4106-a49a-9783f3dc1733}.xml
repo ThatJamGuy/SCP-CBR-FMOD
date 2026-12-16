@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{9b20afd8-9141-4106-a49a-9783f3dc1733}">
 		<property name="assetPath">
-			<value>SFX_New/General/lightflicker_02_loop.ogg</value>
+			<value>sfx_new_a/General/lightflicker_02_loop.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

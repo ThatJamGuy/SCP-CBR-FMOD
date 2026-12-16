@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{34d580ff-3330-4df3-94e0-f42b032e115f}">
 		<property name="assetPath">
-			<value>SFX_New/Machines/Tesla/tesla_recharge.wav</value>
+			<value>sfx_new_a/Machines/Tesla/tesla_recharge.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

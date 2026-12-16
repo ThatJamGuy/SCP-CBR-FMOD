@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{e777dfb1-60d5-4014-be8e-82e43523f9ed}">
 		<property name="assetPath">
-			<value>SFX_New/Ambience/Loops/industrial_ambience_05.ogg</value>
+			<value>sfx_new_a/Ambience/Loops/industrial_ambience_05.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

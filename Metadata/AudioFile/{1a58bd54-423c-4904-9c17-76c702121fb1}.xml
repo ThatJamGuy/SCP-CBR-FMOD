@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{1a58bd54-423c-4904-9c17-76c702121fb1}">
 		<property name="assetPath">
-			<value>SFX_New/General/light_break.ogg</value>
+			<value>sfx_new_a/General/light_break.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

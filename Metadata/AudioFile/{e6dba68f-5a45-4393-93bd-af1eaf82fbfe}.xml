@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{e6dba68f-5a45-4393-93bd-af1eaf82fbfe}">
 		<property name="assetPath">
-			<value>SFX_New/Ambience/OneShots/misc_amb8.ogg</value>
+			<value>sfx_new_a/Ambience/OneShots/misc_amb8.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{d786c325-513b-4850-b55b-0d52318d6e77}">
 		<property name="assetPath">
-			<value>SFX_New/General/medboom1.ogg</value>
+			<value>sfx_new_a/General/medboom1.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

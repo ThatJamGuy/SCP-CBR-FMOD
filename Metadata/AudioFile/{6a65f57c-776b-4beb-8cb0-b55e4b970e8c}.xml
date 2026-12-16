@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{6a65f57c-776b-4beb-8cb0-b55e4b970e8c}">
 		<property name="assetPath">
-			<value>SFX_New/scp/173/173-moving_hostile.wav</value>
+			<value>sfx_new_a/scp/173/173-moving_hostile.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

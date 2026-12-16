@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{e8f7e412-79e1-4286-8a71-cfc4c531954a}">
 		<property name="assetPath">
-			<value>SFX_New/Character/Skev/skev_lockdown.ogg</value>
+			<value>voice/skev/skev_lockdown.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

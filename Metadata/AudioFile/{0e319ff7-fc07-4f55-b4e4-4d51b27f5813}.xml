@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{0e319ff7-fc07-4f55-b4e4-4d51b27f5813}">
 		<property name="assetPath">
-			<value>SFX_New/Alarms/alarm_16.wav</value>
+			<value>sfx_new_a/Alarms/alarm_16.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

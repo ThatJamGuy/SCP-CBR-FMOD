@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{ff3f2b02-5c32-402c-8ab7-9af0f81984c5}">
 		<property name="assetPath">
-			<value>SFX_New/General/water_pipe_loop.ogg</value>
+			<value>sfx_new_a/General/water_pipe_loop.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

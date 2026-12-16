@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{4ec4ce8c-20de-4e78-ac0a-956e3c58bae5}">
 		<property name="assetPath">
-			<value>SFX_New/Vehicles/Helicopter/blades_spinning_loop_mono.ogg</value>
+			<value>sfx_new_a/Vehicles/Helicopter/blades_spinning_loop_mono.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

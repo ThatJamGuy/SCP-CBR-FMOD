@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{82c693cd-8e47-41d5-8f6d-886ce4c3f252}">
 		<property name="assetPath">
-			<value>SFX_New/stingers/173-horror_distant_7.wav</value>
+			<value>sfx_new_a/stingers/173-horror_distant_7.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{952ce36a-ef02-4cd7-b4b6-abe9b2dbea9e}">
 		<property name="assetPath">
-			<value>SFX_New/General/activate_big_b.ogg</value>
+			<value>sfx_new_a/General/activate_big_b.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

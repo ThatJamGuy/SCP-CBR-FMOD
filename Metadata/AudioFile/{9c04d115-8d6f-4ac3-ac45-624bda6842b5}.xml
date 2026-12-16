@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{9c04d115-8d6f-4ac3-ac45-624bda6842b5}">
 		<property name="assetPath">
-			<value>sfx_cb/Character/Guard/096ServerRoom2.ogg</value>
+			<value>sfx_cb_a/Character/Guard/096ServerRoom2.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

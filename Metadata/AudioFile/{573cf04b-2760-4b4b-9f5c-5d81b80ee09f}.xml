@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{573cf04b-2760-4b4b-9f5c-5d81b80ee09f}">
 		<property name="assetPath">
-			<value>SFX_New/Ambience/OneShots/scream_far2.wav</value>
+			<value>sfx_new_a/Ambience/OneShots/scream_far2.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

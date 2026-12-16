@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{53d505b0-8ce9-4fc1-b6f7-cd9a7ae7104c}">
 		<property name="assetPath">
-			<value>SFX_New/General/water3.wav</value>
+			<value>sfx_new_a/General/water3.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{cd5ed9a7-e2e1-43cb-b0aa-5e23ed954edd}">
 		<property name="assetPath">
-			<value>SFX_New/scp/914/Refining.ogg</value>
+			<value>sfx_new_a/scp/914/Refining.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

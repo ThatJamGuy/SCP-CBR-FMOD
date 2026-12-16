@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{8235c4e9-8966-4808-8725-8ae9b03b70bb}">
 		<property name="assetPath">
-			<value>sfx_cb/SCP/096/Scream.ogg</value>
+			<value>sfx_cb_a/SCP/096/Scream.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{343666db-a4e8-4952-ab83-b29283c0a489}">
 		<property name="assetPath">
-			<value>SFX_New/Vehicles/Helicopter/hover_deep_loop_mono.ogg</value>
+			<value>sfx_new_a/Vehicles/Helicopter/hover_deep_loop_mono.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{18269335-b728-41cd-9040-8898ef433af1}">
 		<property name="assetPath">
-			<value>SFX_New/General/typing_loop.ogg</value>
+			<value>sfx_new_a/General/typing_loop.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

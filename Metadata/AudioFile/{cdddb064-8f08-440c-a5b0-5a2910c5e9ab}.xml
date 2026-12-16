@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{cdddb064-8f08-440c-a5b0-5a2910c5e9ab}">
 		<property name="assetPath">
-			<value>SFX_New/Character/Jam/scripted_jam_03.ogg</value>
+			<value>voice/jam/jam_intro_b.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{4aab4222-7f93-4e3d-973e-b0df245356f8}">
 		<property name="assetPath">
-			<value>sfx_cb/General/Elevator/elevator_moving_end.ogg</value>
+			<value>sfx_cb_a/General/Elevator/elevator_moving_end.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

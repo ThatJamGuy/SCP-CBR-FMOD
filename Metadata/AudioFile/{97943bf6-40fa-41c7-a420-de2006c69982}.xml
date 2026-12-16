@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{97943bf6-40fa-41c7-a420-de2006c69982}">
 		<property name="assetPath">
-			<value>SFX_New/General/electricity_spark_04.wav</value>
+			<value>sfx_new_a/General/electricity_spark_04.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

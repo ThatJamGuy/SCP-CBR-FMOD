@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{feb132d1-bb70-46cf-9790-ee9b501d74fb}">
 		<property name="assetPath">
-			<value>SFX_New/Character/jamgoober_postmortem.wav</value>
+			<value>voice/jam/jamgoober_postmortem.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
