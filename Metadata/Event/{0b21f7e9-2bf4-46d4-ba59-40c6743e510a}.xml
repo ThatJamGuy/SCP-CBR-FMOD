@@ -190,6 +190,9 @@
 		<property name="start">
 			<value>9</value>
 		</property>
+		<relationship name="modulators">
+			<destination>{36cef81b-2db9-4d8f-bf23-6b40c7101455}</destination>
+		</relationship>
 		<relationship name="event">
 			<destination>{ad6c2b61-15d7-4e3a-a490-b999d35160cb}</destination>
 		</relationship>
@@ -311,6 +314,17 @@
 		</property>
 		<property name="attackTime">
 			<value>5000</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="ADSRModulator" id="{36cef81b-2db9-4d8f-bf23-6b40c7101455}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
 		</property>
 		<property name="finalValue">
 			<value>-80</value>

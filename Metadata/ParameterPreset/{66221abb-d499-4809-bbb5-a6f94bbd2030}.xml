@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{66221abb-d499-4809-bbb5-a6f94bbd2030}">
+		<property name="name">
+			<value>LoopEndQueued</value>
+		</property>
+		<relationship name="folder">
+			<destination>{dbfc9de4-f252-43a2-bdbb-fe88d51c6606}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{eb74c48e-661e-4993-a2f3-c1cca72f8d7e}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{eb74c48e-661e-4993-a2f3-c1cca72f8d7e}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>False</value>
+			<value>True</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -100,6 +100,9 @@
 	</object>
 	<object class="MixerBusPanner" id="{337fab1c-dabe-40ab-b45c-10192aac2e8f}" />
 	<object class="EventSound" id="{8d1aadbd-8e17-4314-8ab4-994d8d5cb4e9}">
+		<relationship name="modulators">
+			<destination>{62166b49-b63e-4844-a898-b0981cd64f25}</destination>
+		</relationship>
 		<relationship name="event">
 			<destination>{a08e5f2f-804f-4852-8bd9-12978a665255}</destination>
 		</relationship>
@@ -108,6 +111,9 @@
 		<property name="start">
 			<value>1</value>
 		</property>
+		<relationship name="modulators">
+			<destination>{c685cf5e-eb33-4c23-b90a-02f5e3ad46ff}</destination>
+		</relationship>
 		<relationship name="event">
 			<destination>{32abbeb8-277e-4d2b-8a2a-220ff98bb783}</destination>
 		</relationship>
@@ -133,6 +139,28 @@
 	</object>
 	<object class="MixerBusPanner" id="{55be0c34-17ae-4cd6-9fd6-41c49aa8a701}" />
 	<object class="MixerBusFader" id="{107bcdb9-fc0a-44b0-bc8b-bd28ae0beb9d}" />
+	<object class="ADSRModulator" id="{62166b49-b63e-4844-a898-b0981cd64f25}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="ADSRModulator" id="{c685cf5e-eb33-4c23-b90a-02f5e3ad46ff}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="MixerBusEffectChain" id="{487edea4-053a-48d5-bf9a-4eeef56c6177}">
 		<relationship name="effects">
 			<destination>{e3501bf2-b262-43e2-8ca4-fb8a3998e4eb}</destination>

@@ -253,6 +253,9 @@
 		<property name="length">
 			<value>79.123708333333326</value>
 		</property>
+		<property name="triggerConditionMode">
+			<value>1</value>
+		</property>
 		<relationship name="timeline">
 			<destination>{52b51fd6-6699-4815-bd1c-996803e5e115}</destination>
 		</relationship>
@@ -267,6 +270,7 @@
 		</relationship>
 		<relationship name="triggerConditions">
 			<destination>{38e8c189-8759-4f49-a322-916e0eff5683}</destination>
+			<destination>{f3f087b0-09bb-4aa8-bd81-7add76721d1e}</destination>
 		</relationship>
 	</object>
 	<object class="LoopRegion" id="{589c8da0-c973-4c82-8215-107a89960877}">
@@ -341,6 +345,17 @@
 		<property name="eventState">
 			<value>1</value>
 		</property>
+	</object>
+	<object class="ParameterCondition" id="{f3f087b0-09bb-4aa8-bd81-7add76721d1e}">
+		<property name="minimum">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>1</value>
+		</property>
+		<relationship name="parameter">
+			<destination>{eb74c48e-661e-4993-a2f3-c1cca72f8d7e}</destination>
+		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{fc4151c1-21ad-4ff4-b0a0-2fd4e35ad0d2}" />
 	<object class="AutomationPoint" id="{831590a9-18d9-4e95-a2c9-b5aa9a0ff849}">
