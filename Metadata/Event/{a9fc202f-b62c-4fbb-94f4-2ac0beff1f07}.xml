@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{a9fc202f-b62c-4fbb-94f4-2ac0beff1f07}">
 		<property name="name">
-			<value>106_Breathing</value>
+			<value>106-Breathing</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>
@@ -64,7 +64,7 @@
 	<object class="MarkerTrack" id="{6642ccb8-fc7c-4b3c-8d2d-d602ad4edd6f}" />
 	<object class="GroupTrack" id="{dfc1bcf4-a6ef-456b-b973-c244c77f633d}">
 		<relationship name="modules">
-			<destination>{a7c860e7-0381-4704-b98a-ec7819893c01}</destination>
+			<destination>{50b11d46-831b-470f-8104-66a439b5a13c}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{fde58197-e26a-4f31-8faf-3e30d00ac0b1}</destination>
@@ -72,10 +72,10 @@
 	</object>
 	<object class="Timeline" id="{5b904c78-4273-4382-bc6a-b508da4f1905}">
 		<relationship name="modules">
-			<destination>{a7c860e7-0381-4704-b98a-ec7819893c01}</destination>
+			<destination>{50b11d46-831b-470f-8104-66a439b5a13c}</destination>
 		</relationship>
 		<relationship name="markers">
-			<destination>{7e4e6072-fc60-4935-a409-ae0026b40b3c}</destination>
+			<destination>{03440300-3812-4399-af80-d67067d3dceb}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{d474323b-0c9b-4dc4-8c89-49f6e60ac44e}">
@@ -95,12 +95,12 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{c0879910-fbb8-44f2-9b6a-5ce6e0ae74c3}" />
-	<object class="SingleSound" id="{a7c860e7-0381-4704-b98a-ec7819893c01}">
+	<object class="SingleSound" id="{50b11d46-831b-470f-8104-66a439b5a13c}">
 		<property name="length">
-			<value>2.7631746031746034</value>
+			<value>6.0022916666666664</value>
 		</property>
 		<relationship name="audioFile">
-			<destination>{5c1bd468-0d74-4b6e-bf5b-f8aa31cecf9d}</destination>
+			<destination>{35c780ed-8ab5-4bf6-a504-eb31d4097aa3}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{fde58197-e26a-4f31-8faf-3e30d00ac0b1}">
@@ -117,12 +117,12 @@
 			<destination>{d474323b-0c9b-4dc4-8c89-49f6e60ac44e}</destination>
 		</relationship>
 	</object>
-	<object class="LoopRegion" id="{7e4e6072-fc60-4935-a409-ae0026b40b3c}">
+	<object class="LoopRegion" id="{03440300-3812-4399-af80-d67067d3dceb}">
 		<property name="position">
 			<value>0</value>
 		</property>
 		<property name="length">
-			<value>2.7631746031746034</value>
+			<value>6.0022916666666664</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{5b904c78-4273-4382-bc6a-b508da4f1905}</destination>

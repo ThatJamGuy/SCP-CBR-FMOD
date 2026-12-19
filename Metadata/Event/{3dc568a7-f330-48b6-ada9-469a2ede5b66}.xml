@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{3dc568a7-f330-48b6-ada9-469a2ede5b66}">
 		<property name="name">
-			<value>106_TeslaRetreat</value>
+			<value>106-Tesla_Retreat</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>

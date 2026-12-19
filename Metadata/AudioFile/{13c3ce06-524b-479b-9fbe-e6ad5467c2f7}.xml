@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{13c3ce06-524b-479b-9fbe-e6ad5467c2f7}">
 		<property name="assetPath">
-			<value>sfx_new_a/Ambience/OneShots/metalhit_far2.wav</value>
+			<value>sfx_new_a/ambience/one-shots/metal/metalhit_far2.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

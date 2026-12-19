@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{554bdfc2-5be4-423a-9e47-29ba9252a5c6}">
 		<property name="assetPath">
-			<value>sfx_cb/Character/Guard/Ulgrin/EscortDone3.ogg</value>
+			<value>voice/guard/ulgrin/ulgrin_escortdone_3.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

@@ -147,6 +147,7 @@
 		<relationship name="sounds">
 			<destination>{9dd60496-de9d-4eac-9e30-741e87bd4559}</destination>
 			<destination>{dbc19fc2-f992-417b-b8f7-98458d20bd74}</destination>
+			<destination>{806aba5a-4f0c-4cd3-8d2c-45cba4b3c5bc}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{b76529ac-e2ff-4bb1-a860-8ac3252b2f85}">
@@ -164,6 +165,11 @@
 	<object class="EventSound" id="{dbc19fc2-f992-417b-b8f7-98458d20bd74}">
 		<relationship name="event">
 			<destination>{7716b82b-bc88-4882-8b29-b7ea34decae3}</destination>
+		</relationship>
+	</object>
+	<object class="EventSound" id="{806aba5a-4f0c-4cd3-8d2c-45cba4b3c5bc}">
+		<relationship name="event">
+			<destination>{6309fa58-db5c-4c41-953c-f2f668cac721}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{705893de-3504-4953-9670-27216264f434}" />

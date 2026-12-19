@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{d4ac2338-e60d-4ab7-b2ef-1d5178b521d7}">
 		<property name="name">
-			<value>106_Emerge</value>
+			<value>106-Emerge</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>
@@ -59,7 +59,11 @@
 			<destination>{de1f9e87-a2f4-4905-ac6d-27c0b4ec068e}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{85bad1b2-4951-4191-831f-b1bff3a7b7c3}" />
+	<object class="EventAutomatableProperties" id="{85bad1b2-4951-4191-831f-b1bff3a7b7c3}">
+		<property name="priority">
+			<value>3</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{01231d85-4491-4261-af9d-3199d47f7d73}" />
 	<object class="Timeline" id="{02ff9f1c-2613-4952-834f-7c5933a56a15}">
 		<property name="isProxyEnabled">

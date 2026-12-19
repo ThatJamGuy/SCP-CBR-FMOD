@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{06e15d69-eece-4e16-b8c3-f3728910e0a5}">
 		<property name="name">
-			<value>AmbientHits_LCZ</value>
+			<value>AmbientHits_CB_LCZ</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>
@@ -101,6 +101,7 @@
 	</object>
 	<object class="MixerBusPanner" id="{724236c5-dd21-4648-a45d-35c2d18652fa}" />
 	<object class="MultiSound" id="{b1ff5680-86c8-4abe-b0eb-e1a8112fbe85}">
+		<property name="name" />
 		<relationship name="sounds">
 			<destination>{fb72e9a0-f5fc-4bdb-89a2-b6c7979861d4}</destination>
 			<destination>{a94dbdea-ab9b-4afd-9298-d60b4d59338e}</destination>

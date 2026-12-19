@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{4395f87e-69aa-4740-b1c9-1ae6d568ca15}">
 		<property name="name">
-			<value>106_Laugh</value>
+			<value>106-Laugh</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
@@ -59,7 +59,11 @@
 			<destination>{591fd6f8-bd5b-4385-a8a5-65273e615a06}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{034bec25-fea9-4da9-b213-6345ac94b801}" />
+	<object class="EventAutomatableProperties" id="{034bec25-fea9-4da9-b213-6345ac94b801}">
+		<property name="priority">
+			<value>1</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{fe52cf29-63a8-40dc-83f0-3d608a5c1354}" />
 	<object class="Timeline" id="{3f8f5969-2bfe-4131-91ec-c59cafedcf82}">
 		<property name="isProxyEnabled">

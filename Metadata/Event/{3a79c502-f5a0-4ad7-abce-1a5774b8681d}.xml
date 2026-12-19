@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{3a79c502-f5a0-4ad7-abce-1a5774b8681d}">
 		<property name="name">
-			<value>106_Sinkhole</value>
+			<value>106-Sinkhole</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{afbe1d9c-0678-4150-b125-4930d2aab8cf}">
 		<property name="name">
-			<value>106_CatchUp</value>
+			<value>106-Catch_Up</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>
@@ -59,7 +59,11 @@
 			<destination>{de1f9e87-a2f4-4905-ac6d-27c0b4ec068e}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{f89278d9-69cc-42e6-ab1e-c1c260c0aaf6}" />
+	<object class="EventAutomatableProperties" id="{f89278d9-69cc-42e6-ab1e-c1c260c0aaf6}">
+		<property name="priority">
+			<value>3</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{244cdc16-1657-4a00-8138-8a86cd85a84a}" />
 	<object class="Timeline" id="{fe432454-1a87-44a4-b491-0ed2ad1b3fb0}">
 		<property name="isProxyEnabled">

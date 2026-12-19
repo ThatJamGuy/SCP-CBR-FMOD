@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{14ed8637-c3ad-418d-8b49-426be7e14184}">
 		<property name="assetPath">
-			<value>sfx_new_a/Ambience/OneShots/soundscape_indoorboom5.wav</value>
+			<value>sfx_new_a/ambience/one-shots/misc/misc_amb_22.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

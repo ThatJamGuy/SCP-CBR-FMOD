@@ -148,7 +148,7 @@
 			<value>-10</value>
 		</property>
 		<property name="name">
-			<value>Audio 2</value>
+			<value>AmbientHits_Tube</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{6d6d4836-eee7-480e-a681-bb6bff423e8d}</destination>

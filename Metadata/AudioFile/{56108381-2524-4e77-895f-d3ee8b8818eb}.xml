@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{56108381-2524-4e77-895f-d3ee8b8818eb}">
 		<property name="assetPath">
-			<value>sfx_new_a/Interact/button_press_b.ogg</value>
+			<value>sfx_new_a/interact/interact-button_b.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

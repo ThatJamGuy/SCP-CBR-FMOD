@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{c94bb9dd-798e-45d4-8e5c-7252b528805a}">
 		<property name="assetPath">
-			<value>sfx_new_a/Interact/lever_start.ogg</value>
+			<value>sfx_new_a/interact/interact-lever_start.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

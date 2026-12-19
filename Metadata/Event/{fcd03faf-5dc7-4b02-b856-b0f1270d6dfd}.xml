@@ -96,6 +96,9 @@
 	</object>
 	<object class="MixerBusPanner" id="{81f7dd9e-9232-43fc-ac44-24647fb54f94}" />
 	<object class="EventSound" id="{a9c2c308-92d7-41e0-bf70-acbbc7affb6d}">
+		<relationship name="modulators">
+			<destination>{cb3c8834-9aa3-4d80-9285-0f6857b19861}</destination>
+		</relationship>
 		<relationship name="event">
 			<destination>{277a48b1-6738-4484-8e8d-a52ff3819bbe}</destination>
 		</relationship>
@@ -129,6 +132,17 @@
 	</object>
 	<object class="MixerBusPanner" id="{7085ef8d-f60a-489e-82b4-75de07bc8501}" />
 	<object class="MixerBusFader" id="{df1690a8-88d1-4b6a-8617-47cf36327ca4}" />
+	<object class="ADSRModulator" id="{cb3c8834-9aa3-4d80-9285-0f6857b19861}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="MixerBusEffectChain" id="{ea465b85-adee-4c99-bf51-64fa96507c79}">
 		<relationship name="effects">
 			<destination>{880a10ef-6205-4a17-95ce-a3eb16ac62b7}</destination>

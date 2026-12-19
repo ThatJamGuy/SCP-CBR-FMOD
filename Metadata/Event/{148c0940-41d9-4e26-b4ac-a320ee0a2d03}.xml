@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{148c0940-41d9-4e26-b4ac-a320ee0a2d03}">
 		<property name="name">
-			<value>106_WallTraverse</value>
+			<value>106-Wall-Traverse</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>
@@ -59,7 +59,11 @@
 			<destination>{de1f9e87-a2f4-4905-ac6d-27c0b4ec068e}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{f3b44705-a747-4158-ab6f-30d6d20a5832}" />
+	<object class="EventAutomatableProperties" id="{f3b44705-a747-4158-ab6f-30d6d20a5832}">
+		<property name="priority">
+			<value>3</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{6369e184-be63-4a81-8c28-81a9fc946f1c}" />
 	<object class="Timeline" id="{516871b9-b9e3-419a-9b7d-b2ceb3584202}">
 		<property name="isProxyEnabled">

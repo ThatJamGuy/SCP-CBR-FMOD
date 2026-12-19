@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{d36a8ecf-ae54-4c39-8718-c62ef1c09144}">
 		<property name="assetPath">
-			<value>sfx_new_a/Radio/tape_end.ogg</value>
+			<value>sfx_new_a/interact/interact-tape_end.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

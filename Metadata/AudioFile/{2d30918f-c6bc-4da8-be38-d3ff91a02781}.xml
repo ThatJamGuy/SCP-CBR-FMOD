@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{2d30918f-c6bc-4da8-be38-d3ff91a02781}">
 		<property name="assetPath">
-			<value>sfx_cb/Character/Guard/Ulgrin/BeforeDoorOpen.ogg</value>
+			<value>voice/guard/ulgrin/BeforeDoorOpen.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
