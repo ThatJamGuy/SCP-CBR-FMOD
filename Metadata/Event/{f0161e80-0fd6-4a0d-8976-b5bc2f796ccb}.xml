@@ -146,12 +146,12 @@
 			<value>0</value>
 		</property>
 		<property name="curveShape">
-			<value>-0.2547189</value>
+			<value>0.51768738</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{569ee9d4-222a-46ea-8360-ef70fa109d98}">
 		<property name="position">
-			<value>1.5</value>
+			<value>2</value>
 		</property>
 		<property name="value">
 			<value>1</value>

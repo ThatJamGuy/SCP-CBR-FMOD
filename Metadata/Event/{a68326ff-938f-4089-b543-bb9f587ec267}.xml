@@ -59,7 +59,7 @@
 	</object>
 	<object class="EventAutomatableProperties" id="{280542b7-2b3b-4908-9ea8-c4849ce29899}">
 		<property name="maximumDistance">
-			<value>15</value>
+			<value>10</value>
 		</property>
 	</object>
 	<object class="MarkerTrack" id="{6b838ab4-003a-4dd9-a049-138c6b7733ac}" />
