@@ -60,6 +60,9 @@
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{7a031d8c-784c-4893-916e-a7096e27a8b2}">
+		<property name="priority">
+			<value>4</value>
+		</property>
 		<property name="maximumDistance">
 			<value>10</value>
 		</property>
