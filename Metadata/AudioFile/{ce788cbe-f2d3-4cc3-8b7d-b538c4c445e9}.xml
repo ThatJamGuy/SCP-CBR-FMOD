@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{ce788cbe-f2d3-4cc3-8b7d-b538c4c445e9}">
 		<property name="assetPath">
-			<value>sfx_new_a/Step/Walk/step_concrete_06b.ogg</value>
+			<value>sfx_new_a/step/concrete/step_concrete_06b.ogg</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

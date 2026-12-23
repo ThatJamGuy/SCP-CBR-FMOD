@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{6227c0a8-e7f1-4520-8f94-7711c4600ac8}">
 		<property name="name">
-			<value>AmbientHits_CB_General</value>
+			<value>AOS_CB_General</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>

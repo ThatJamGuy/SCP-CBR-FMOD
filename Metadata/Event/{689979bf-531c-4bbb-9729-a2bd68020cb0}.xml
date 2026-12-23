@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{689979bf-531c-4bbb-9729-a2bd68020cb0}">
 		<property name="name">
-			<value>AmbientHits_Chamber</value>
+			<value>AOS_Chamber</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>
@@ -104,7 +104,6 @@
 		<relationship name="sounds">
 			<destination>{e62bbd6a-a5e1-4ad8-8817-1f3dc1f9054b}</destination>
 			<destination>{1dbb95d3-365c-4a8a-abf1-769f9ad7794e}</destination>
-			<destination>{977cf49a-d5c7-4293-8bac-5419e7af83ab}</destination>
 			<destination>{4d4a530f-ec2d-4178-9297-e872ae634ff1}</destination>
 			<destination>{8aa1d131-82fb-4c6e-a73f-eb73807f2924}</destination>
 			<destination>{f5862958-ff3b-4ec5-b71c-3ba930e4e940}</destination>
@@ -123,11 +122,6 @@
 	<object class="SingleSound" id="{1dbb95d3-365c-4a8a-abf1-769f9ad7794e}">
 		<relationship name="audioFile">
 			<destination>{c9652f36-7d71-46a4-a81f-480b8b44cebd}</destination>
-		</relationship>
-	</object>
-	<object class="SingleSound" id="{977cf49a-d5c7-4293-8bac-5419e7af83ab}">
-		<relationship name="audioFile">
-			<destination>{2a7852f9-f3a4-4287-8ce3-5bb5febbae12}</destination>
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{4d4a530f-ec2d-4178-9297-e872ae634ff1}">

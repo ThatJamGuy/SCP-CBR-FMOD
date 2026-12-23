@@ -61,7 +61,7 @@
 	</object>
 	<object class="EventAutomatableProperties" id="{41225661-48f7-4f2c-927b-ed964c8f2a07}">
 		<property name="priority">
-			<value>3</value>
+			<value>4</value>
 		</property>
 	</object>
 	<object class="MarkerTrack" id="{c94f7569-5d1e-4baa-ba53-595f53df2fba}" />

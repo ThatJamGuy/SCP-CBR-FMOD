@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{fed71347-8017-4485-8547-259c8719c549}">
 		<property name="name">
-			<value>AmbientHits_Tube</value>
+			<value>AOS_Tube</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>

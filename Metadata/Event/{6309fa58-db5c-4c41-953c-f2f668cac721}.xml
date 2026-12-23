@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{6309fa58-db5c-4c41-953c-f2f668cac721}">
 		<property name="name">
-			<value>AmbientHits_Misc</value>
+			<value>AOS_Misc</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>
@@ -144,6 +144,7 @@
 			<destination>{bdbe3a62-408f-4f40-a005-8d235ece6032}</destination>
 			<destination>{06e8dd1f-7bd4-44e6-b20d-200ef5bac8ff}</destination>
 			<destination>{41528f86-6fc4-418a-baa6-ca94ba82697f}</destination>
+			<destination>{8a972860-e5ca-4640-b9d9-59e7cd7c9a2e}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{5d6d9e64-201b-4415-9e5c-4b40ac97b322}" />
@@ -268,6 +269,11 @@
 	<object class="SingleSound" id="{41528f86-6fc4-418a-baa6-ca94ba82697f}">
 		<relationship name="audioFile">
 			<destination>{99f78397-5238-49da-a875-87e0923ade77}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{8a972860-e5ca-4640-b9d9-59e7cd7c9a2e}">
+		<relationship name="audioFile">
+			<destination>{4a579062-77aa-446b-838c-829f5df36a99}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{bca22b37-d228-44fd-b4f6-51c8f6b9861d}" />
