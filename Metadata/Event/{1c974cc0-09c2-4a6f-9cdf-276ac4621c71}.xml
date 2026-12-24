@@ -247,7 +247,7 @@
 			<value>270</value>
 		</property>
 		<property name="earlyDelay">
-			<value>13</value>
+			<value>64</value>
 		</property>
 		<property name="lateDelay">
 			<value>20</value>

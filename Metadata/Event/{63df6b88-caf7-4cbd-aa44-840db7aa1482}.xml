@@ -56,7 +56,11 @@
 			<destination>{de1f9e87-a2f4-4905-ac6d-27c0b4ec068e}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{166f1dd0-8a4a-43a2-8af3-772aeb5c7b11}" />
+	<object class="EventAutomatableProperties" id="{166f1dd0-8a4a-43a2-8af3-772aeb5c7b11}">
+		<property name="priority">
+			<value>1</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{6d529934-e9f9-463c-aef4-c463cb8a690b}" />
 	<object class="GroupTrack" id="{f376a2a9-5a00-41d5-b5b9-5c6a88ada9ac}">
 		<relationship name="modules">
@@ -75,6 +79,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{805e7ed6-4b05-4e06-9473-9bf572175897}">
+		<property name="volume">
+			<value>-5</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{fab8913c-a2c2-4ecb-a7a6-94cdbbb84aae}</destination>
 		</relationship>

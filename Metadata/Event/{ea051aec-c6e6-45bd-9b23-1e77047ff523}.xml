@@ -76,7 +76,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{ae3ddbcd-d4ea-4217-bd2e-9a9f270d7b46}">
 		<property name="volume">
-			<value>-7</value>
+			<value>-10</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{4d9c2614-7bc0-4ec5-93b8-5e335f3b22d7}</destination>
@@ -152,6 +152,9 @@
 		</property>
 		<property name="value">
 			<value>0</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.219251826</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{bb70f109-4f3b-458b-9961-34aaf88aba4e}">
