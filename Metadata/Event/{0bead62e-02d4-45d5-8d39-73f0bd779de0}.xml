@@ -101,6 +101,9 @@
 		<property name="maximumTimeBetweenSounds">
 			<value>300000</value>
 		</property>
+		<property name="minimumScatterDistance">
+			<value>5</value>
+		</property>
 		<relationship name="sound">
 			<destination>{2d75adfa-9e5f-48a3-9617-8bd9f2177e26}</destination>
 		</relationship>

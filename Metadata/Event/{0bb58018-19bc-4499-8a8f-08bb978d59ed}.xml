@@ -5,7 +5,7 @@
 			<value>Surge</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>0</value>
 		</property>
 		<relationship name="folder">
 			<destination>{fa281c0e-65f0-4bca-82a0-2115ecde043e}</destination>
@@ -82,11 +82,7 @@
 			<destination>{bfba3e25-7569-4239-8033-08ebb0632ad6}</destination>
 		</relationship>
 	</object>
-	<object class="MultiSound" id="{40ff3346-4d99-4250-9a80-3779fecd8153}">
-		<relationship name="sounds">
-			<destination>{b3a441e9-b238-4340-9fb3-0977a9d8719c}</destination>
-		</relationship>
-	</object>
+	<object class="MultiSound" id="{40ff3346-4d99-4250-9a80-3779fecd8153}" />
 	<object class="MixerBusEffectChain" id="{ae708994-0407-49aa-b88e-0cd056648223}">
 		<relationship name="effects">
 			<destination>{a294235c-f573-4c76-9d6e-caca8406c68b}</destination>
@@ -99,11 +95,6 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{78554c48-a1b3-4421-ac1c-270ce33bb668}" />
-	<object class="SingleSound" id="{b3a441e9-b238-4340-9fb3-0977a9d8719c}">
-		<relationship name="audioFile">
-			<destination>{88e303a5-1227-403a-a9a3-9628c5a8343f}</destination>
-		</relationship>
-	</object>
 	<object class="MixerBusFader" id="{a294235c-f573-4c76-9d6e-caca8406c68b}" />
 	<object class="MixerBusFader" id="{a17adb9c-64c2-4b8f-b44e-8427a21d01ab}" />
 </objects>

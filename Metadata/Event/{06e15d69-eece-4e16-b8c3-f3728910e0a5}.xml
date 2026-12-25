@@ -103,7 +103,6 @@
 	<object class="MultiSound" id="{b1ff5680-86c8-4abe-b0eb-e1a8112fbe85}">
 		<relationship name="sounds">
 			<destination>{a94dbdea-ab9b-4afd-9298-d60b4d59338e}</destination>
-			<destination>{97047ba9-8f4e-45a0-ab46-fb25bdf3f1b5}</destination>
 			<destination>{0b479511-87e8-4668-86bb-bfc8a6b28f59}</destination>
 			<destination>{8c72de84-a062-4662-aa8b-c3c680d70f42}</destination>
 			<destination>{2d7587de-0a30-4522-ac2a-120f784c2964}</destination>
@@ -120,11 +119,6 @@
 	<object class="SingleSound" id="{a94dbdea-ab9b-4afd-9298-d60b4d59338e}">
 		<relationship name="audioFile">
 			<destination>{2f23920b-fb06-4731-8002-6e29dd7af5f3}</destination>
-		</relationship>
-	</object>
-	<object class="SingleSound" id="{97047ba9-8f4e-45a0-ab46-fb25bdf3f1b5}">
-		<relationship name="audioFile">
-			<destination>{922da553-ff02-4d2e-841a-f07352820f06}</destination>
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{0b479511-87e8-4668-86bb-bfc8a6b28f59}">

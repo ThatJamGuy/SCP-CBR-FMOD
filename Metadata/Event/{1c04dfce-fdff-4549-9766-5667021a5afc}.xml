@@ -114,7 +114,11 @@
 	</object>
 	<object class="MixerBusFader" id="{fa32f8e0-7996-47ca-b521-1c751bba2ff7}" />
 	<object class="MixerBusFader" id="{840a26e3-0ed2-4b79-b666-303a6daa5940}" />
-	<object class="SpatialiserEffect" id="{be080059-2840-408e-83bd-7d5b0344b923}" />
+	<object class="SpatialiserEffect" id="{be080059-2840-408e-83bd-7d5b0344b923}">
+		<property name="panBlend">
+			<value>0.904999971</value>
+		</property>
+	</object>
 	<object class="SingleSound" id="{33a65fc7-c235-4db7-9411-6561b597cf49}">
 		<relationship name="audioFile">
 			<destination>{e653c563-a333-4180-8f03-313d9c0a80cc}</destination>

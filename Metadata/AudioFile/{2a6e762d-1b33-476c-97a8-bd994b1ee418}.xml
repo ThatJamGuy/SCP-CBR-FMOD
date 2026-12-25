@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{243743ef-58a6-4143-851e-65e9d51115a8}">
+	<object class="AudioFile" id="{2a6e762d-1b33-476c-97a8-bd994b1ee418}">
 		<property name="assetPath">
-			<value>sfx_new_a/ambience/loops/roomtone_03.ogg</value>
+			<value>sfx_new_a/ambience/one-shots/misc/misc_amb_26.ogg</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
@@ -14,7 +14,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>30.857142857142858</value>
+			<value>45.45673469387755</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{bb207cbb-91a3-438a-8739-c083dc59e2e5}</destination>
